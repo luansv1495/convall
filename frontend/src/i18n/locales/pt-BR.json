@@ -1,0 +1,45 @@
+{
+  "app": {
+    "title": "convall",
+    "subtitle": "Conversor Universal de Arquivos"
+  },
+  "dropzone": {
+    "title": "Solte os arquivos aqui",
+    "description": "ou clique para procurar",
+    "supported": "Imagens, Áudio, Vídeo e Documentos"
+  },
+  "conversion": {
+    "convertTo": "Converter para",
+    "start": "Converter",
+    "converting": "Convertendo...",
+    "done": "Concluído!",
+    "error": "Falha na conversão",
+    "selectFormat": "Selecione o formato",
+    "progress": "Progresso"
+  },
+  "update": {
+    "available": "Nova versão disponível",
+    "version": "A versão {{version}} está pronta para download.",
+    "download": "Atualizar agora",
+    "later": "Depois",
+    "downloading": "Baixando atualização...",
+    "applying": "Aplicando atualização...",
+    "done": "Atualização concluída. Reinicie o app."
+  },
+  "batch": {
+    "file": "arquivo",
+    "files": "arquivos",
+    "convertAll": "Converter Todos ({{count}})",
+    "clearAll": "Limpar todos"
+  },
+  "download": {
+    "save": "Salvar arquivo",
+    "all": "Baixar Todos ({{count}})"
+  },
+  "settings": {
+    "language": "Idioma",
+    "theme": "Tema",
+    "dark": "Escuro",
+    "light": "Claro"
+  }
+}

@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Green accent theme (Emerald-based) – Light mode */
+    --background: 0 0% 100%;
+    --foreground: 150 10% 10%;
+    --card: 0 0% 99%;
+    --card-foreground: 150 10% 10%;
+    --primary: 160 84% 39%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 150 20% 95%;
+    --secondary-foreground: 150 10% 10%;
+    --muted: 150 10% 95%;
+    --muted-foreground: 150 5% 45%;
+    --accent: 160 84% 39%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 150 10% 90%;
+    --input: 150 10% 90%;
+    --ring: 160 84% 39%;
+    --radius: 0.625rem;
+  }
+
+  .dark {
+    --background: 160 10% 6%;
+    --foreground: 150 10% 95%;
+    --card: 160 10% 8%;
+    --card-foreground: 150 10% 95%;
+    --primary: 160 84% 39%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 160 10% 14%;
+    --secondary-foreground: 150 10% 95%;
+    --muted: 160 10% 14%;
+    --muted-foreground: 150 5% 55%;
+    --accent: 160 84% 39%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 160 10% 18%;
+    --input: 160 10% 18%;
+    --ring: 160 84% 39%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family:
+      "Inter",
+      system-ui,
+      -apple-system,
+      sans-serif;
+  }
+}
+
+/* Wails drag region for titlebar */
+.wails-drag {
+  --wails-draggable: drag;
+}
